@@ -11,5 +11,7 @@
     "support_url": "",
     "repository": "https://github.com/SamirAbouelyamin/tw-areej-collection",
     "components": [],
-    "features": []
+    "features": [
+        "landing-page-templates"
+    ]
 }
