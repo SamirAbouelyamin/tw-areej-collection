@@ -1,7 +1,7 @@
 {
     "name": {
         "en": "Areej Collection",
-        "ar": "\u0645\u062c\u0645\u0648\u0639\u0629 \u0627\u0631\u064a\u062c"
+        "ar": "مجموعة اريج"
     },
     "description": {
         "en": "",
@@ -10,5 +10,8 @@
     "author_email": "samiraboelayemeen@gmail.com",
     "support_url": "",
     "repository": "https://github.com/SamirAbouelyamin/tw-areej-collection",
-    "components": []
+    "components": [],
+    "features": [
+        "landing-page-templates"
+    ]
 }
