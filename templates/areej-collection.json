@@ -1,0 +1,750 @@
+{
+  "id": "cf7f3026-cd51-4a76-84b6-34af24f433ae",
+  "components": [
+    {
+      "title": "Creed Aventus",
+      "icon": "sicon-layout-grid",
+      "name": "creed-aventus",
+      "key": "a343a126-1957-43b6-b963-e81f4a09b7ee",
+      "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+      "fields": [
+        {
+          "id": "title_line_1",
+          "type": "string",
+          "label": "السطر الأول من العنوان",
+          "format": "text",
+          "required": true,
+          "value": "أسطورة"
+        },
+        {
+          "id": "title_line_2",
+          "type": "string",
+          "label": "السطر الثاني من العنوان",
+          "format": "text",
+          "required": true,
+          "value": " أفينتوس"
+        },
+        {
+          "id": "product_name",
+          "type": "string",
+          "label": "اسم المنتج",
+          "format": "text",
+          "value": "كريد أفينتوس (Creed Aventus)"
+        },
+        {
+          "id": "description",
+          "type": "string",
+          "label": "وصف المنتج والسعر",
+          "format": "text",
+          "value": "أو دو بارفيوم 100 مل"
+        },
+        {
+          "id": "image",
+          "type": "string",
+          "label": "صورة المنتج",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "image_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة",
+          "format": "text",
+          "value": "زجاجة عطر كريد أفينتوس"
+        },
+        {
+          "id": "button_text",
+          "type": "string",
+          "label": "نص زر الطلب",
+          "format": "text",
+          "value": "تواصل للطلب — 100 ريال"
+        },
+        {
+          "id": "button_url",
+          "type": "string",
+          "label": "رابط زر الطلب",
+          "format": "url",
+          "value": "http://localhost:5173/node_modules/.salla-temp/index.html"
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "label": "لون خلفية القسم",
+          "format": "color",
+          "value": "#0D071A"
+        },
+        {
+          "id": "title_color",
+          "type": "string",
+          "label": "لون العنوان",
+          "format": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "id": "accent_color",
+          "type": "string",
+          "label": "اللون البنفسجي المميز",
+          "format": "color",
+          "value": "#a78bfa"
+        },
+        {
+          "id": "text_color",
+          "type": "string",
+          "label": "لون النصوص الثانوية",
+          "format": "color",
+          "value": "#C4B5FD"
+        },
+        {
+          "id": "button_color",
+          "type": "string",
+          "label": "لون خلفية الزر",
+          "format": "color",
+          "value": "#a78bfa"
+        },
+        {
+          "id": "button_text_color",
+          "type": "string",
+          "label": "لون نص الزر",
+          "format": "color",
+          "value": "#ffffff"
+        }
+      ]
+    },
+    {
+      "title": "Creed Gallery",
+      "icon": "sicon-images",
+      "name": "creed-gallery",
+      "key": "b82d1a65-4c39-48e7-a613-9f5c2d7e8104",
+      "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+      "fields": [
+        {
+          "id": "heading",
+          "type": "string",
+          "label": "عنوان القسم",
+          "format": "text",
+          "value": "صور العطر"
+        },
+        {
+          "id": "subtitle",
+          "type": "string",
+          "label": "وصف القسم",
+          "format": "text",
+          "value": "استعرض تفاصيل زجاجة كريد أفينتوس الفاخرة من زوايا متعددة"
+        },
+        {
+          "id": "image_1",
+          "type": "string",
+          "label": "الصورة الأولى",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "image_1_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الأولى",
+          "format": "text",
+          "value": "زجاجة كريد أفينتوس كاملة"
+        },
+        {
+          "id": "image_1_label",
+          "type": "string",
+          "label": "عنوان الصورة الأولى",
+          "format": "text",
+          "value": "الزجاجة الكاملة — 100 مل"
+        },
+        {
+          "id": "image_2",
+          "type": "string",
+          "label": "الصورة الثانية",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "image_2_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الثانية",
+          "format": "text",
+          "value": "شعار كريد المحفور على الزجاجة"
+        },
+        {
+          "id": "image_2_label",
+          "type": "string",
+          "label": "عنوان الصورة الثانية",
+          "format": "text",
+          "value": "نقش CREED الأيقوني"
+        },
+        {
+          "id": "image_3",
+          "type": "string",
+          "label": "الصورة الثالثة",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "image_3_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الثالثة",
+          "format": "text",
+          "value": "ملصق أفينتوس والجلد الأسود الفاخر"
+        },
+        {
+          "id": "image_3_label",
+          "type": "string",
+          "label": "عنوان الصورة الثالثة",
+          "format": "text",
+          "value": "شعار الفارس وتفاصيل الجلد"
+        },
+        {
+          "id": "image_4",
+          "type": "string",
+          "label": "الصورة الرابعة",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "image_4_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الرابعة",
+          "format": "text",
+          "value": "عرض كريد أفينتوس"
+        },
+        {
+          "id": "image_4_label",
+          "type": "string",
+          "label": "عنوان الصورة الرابعة",
+          "format": "text",
+          "value": "السعر الحصري: 100 ريال"
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "label": "لون خلفية القسم",
+          "format": "color",
+          "value": "#0d071a"
+        },
+        {
+          "id": "title_color",
+          "type": "string",
+          "label": "لون العنوان",
+          "format": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "id": "desc_color",
+          "type": "string",
+          "label": "لون وصف القسم",
+          "format": "color",
+          "value": "#C4B5FD"
+        },
+        {
+          "id": "accent_color",
+          "type": "string",
+          "label": "اللون البنفسجي الأساسي",
+          "format": "color",
+          "value": "#8D4DFF"
+        },
+        {
+          "id": "accent_light",
+          "type": "string",
+          "label": "اللون البنفسجي الفاتح",
+          "format": "color",
+          "value": "#C8A4FF"
+        },
+        {
+          "id": "card_bg",
+          "type": "string",
+          "label": "خلفية بطاقات الصور",
+          "format": "color",
+          "value": "#1C0D35"
+        },
+        {
+          "id": "tag_bg",
+          "type": "string",
+          "label": "خلفية عناوين الصور",
+          "format": "color",
+          "value": "#1A0D2D"
+        },
+        {
+          "id": "tag_color",
+          "type": "string",
+          "label": "لون نصوص الصور",
+          "format": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "id": "border_color",
+          "type": "string",
+          "label": "لون الحدود",
+          "format": "color",
+          "value": "#54229B"
+        },
+        {
+          "id": "control_bg",
+          "type": "string",
+          "label": "خلفية أزرار التنقل",
+          "format": "color",
+          "value": "#1C0D35"
+        },
+        {
+          "id": "control_color",
+          "type": "string",
+          "label": "لون أيقونات التنقل",
+          "format": "color",
+          "value": "#ffffff"
+        },
+        {
+          "id": "progress_bg",
+          "type": "string",
+          "label": "خلفية شريط التقدم",
+          "format": "color",
+          "value": "#54229B"
+        },
+        {
+          "id": "glow_color",
+          "type": "string",
+          "label": "لون التوهج",
+          "format": "color",
+          "value": "#8D4DFF"
+        }
+      ]
+    },
+    {
+      "title": {
+        "ar": "كريد نوتس",
+        "en": "Creed Notes"
+      },
+      "icon": "sicon-layers",
+      "name": "creed-notes",
+      "key": "d92c61e8-7a45-4f31-bc82-9e3a6d14f520",
+      "path": "home.creed-notes",
+      "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+      "fields": [
+        {
+          "id": "heading",
+          "type": "string",
+          "label": "عنوان القسم",
+          "format": "text",
+          "value": "الهرم العطري"
+        },
+        {
+          "id": "subtitle",
+          "type": "string",
+          "label": "وصف القسم",
+          "format": "text",
+          "value": "تركيبة متوازنة بين الانتعاش الفاكهي والفخامة الخشبية المدخنة"
+        },
+        {
+          "id": "notes_count",
+          "type": "number",
+          "label": "عدد الأقسام",
+          "format": "integer",
+          "value": 4,
+          "minimum": 1,
+          "maximum": 5
+        },
+        {
+          "id": "note_1_image",
+          "type": "string",
+          "label": "صورة القسم الأول",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "note_1_image_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الأولى",
+          "format": "text",
+          "value": "افتتاحية كريد أفينتوس"
+        },
+        {
+          "id": "note_1_label",
+          "type": "string",
+          "label": "تصنيف القسم الأول",
+          "format": "text",
+          "value": "01 / الافتتاحية"
+        },
+        {
+          "id": "note_1_title",
+          "type": "string",
+          "label": "عنوان القسم الأول",
+          "format": "text",
+          "value": "أناناس وبرغموت"
+        },
+        {
+          "id": "note_1_description",
+          "type": "string",
+          "label": "وصف القسم الأول",
+          "format": "textarea",
+          "value": "نفحات مشرقة من الأناناس الاستوائي، والبرغموت الإيطالي، والتفاح الأخضر والعنب الأسود تمنحك بداية قوية."
+        },
+        {
+          "id": "note_2_image",
+          "type": "string",
+          "label": "صورة القسم الثاني",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "note_2_image_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الثانية",
+          "format": "text",
+          "value": "قلب عطر كريد أفينتوس"
+        },
+        {
+          "id": "note_2_label",
+          "type": "string",
+          "label": "تصنيف القسم الثاني",
+          "format": "text",
+          "value": "02 / قلب العطر"
+        },
+        {
+          "id": "note_2_title",
+          "type": "string",
+          "label": "عنوان القسم الثاني",
+          "format": "text",
+          "value": "خشب البتولا والباتشولي"
+        },
+        {
+          "id": "note_2_description",
+          "type": "string",
+          "label": "وصف القسم الثاني",
+          "format": "textarea",
+          "value": "الطابع الرجولي الفريد لخشب البتولا المدخن مع الباتشولي ونعومة الياسمين المغربي والورد."
+        },
+        {
+          "id": "note_3_image",
+          "type": "string",
+          "label": "صورة القسم الثالث",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "note_3_image_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الثالثة",
+          "format": "text",
+          "value": "قاعدة كريد أفينتوس"
+        },
+        {
+          "id": "note_3_label",
+          "type": "string",
+          "label": "تصنيف القسم الثالث",
+          "format": "text",
+          "value": "03 / القاعدة"
+        },
+        {
+          "id": "note_3_title",
+          "type": "string",
+          "label": "عنوان القسم الثالث",
+          "format": "text",
+          "value": "المسك والعنبر والسنديان "
+        },
+        {
+          "id": "note_3_description",
+          "type": "string",
+          "label": "وصف القسم الثالث",
+          "format": "textarea",
+          "value": "قاعدة دافئة وغنية من المسك الفاخر وطحلب السنديان والعنبر والفانيليا."
+        },
+        {
+          "id": "note_4_image",
+          "type": "string",
+          "label": "صورة القسم الرابع",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "note_4_image_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الرابعة",
+          "format": "text",
+          "value": "عرض كريد أفينتوس"
+        },
+        {
+          "id": "note_4_label",
+          "type": "string",
+          "label": "تصنيف القسم الرابع",
+          "format": "text",
+          "value": "04 / العرض الحصري"
+        },
+        {
+          "id": "note_4_title",
+          "type": "string",
+          "label": "عنوان القسم الرابع",
+          "format": "text",
+          "value": "100 مل بـ 100 ريال"
+        },
+        {
+          "id": "note_4_description",
+          "type": "string",
+          "label": "وصف القسم الرابع",
+          "format": "textarea",
+          "value": "احصل على تجربة كريد أفينتوس الأيقونية بالحجم الكامل 100 مل بسعر استثنائي قدره 100 ريال فقط."
+        },
+        {
+          "id": "note_5_image",
+          "type": "string",
+          "label": "صورة القسم الخامس",
+          "format": "image",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "note_5_image_alt",
+          "type": "string",
+          "label": "الوصف البديل للصورة الخامسة",
+          "format": "text",
+          "value": "تجربة كريد أفينتوس"
+        },
+        {
+          "id": "note_5_label",
+          "type": "string",
+          "label": "تصنيف القسم الخامس",
+          "format": "text",
+          "value": "05 / التجربة"
+        },
+        {
+          "id": "note_5_title",
+          "type": "string",
+          "label": "عنوان القسم الخامس",
+          "format": "text",
+          "value": "تجربة عطرية استثنائية"
+        },
+        {
+          "id": "note_5_description",
+          "type": "string",
+          "label": "وصف القسم الخامس",
+          "format": "textarea",
+          "value": "اكتشف تفاصيل العطر وتوازن مكوناته في تجربة تجمع بين الانتعاش والفخامة والثبات."
+        },
+        {
+          "id": "bg_color",
+          "type": "string",
+          "label": "خلفية القسم",
+          "format": "color",
+          "value": "#0D071A"
+        },
+        {
+          "id": "title_color",
+          "type": "string",
+          "label": "لون العناوين",
+          "format": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "id": "desc_color",
+          "type": "string",
+          "label": "لون النصوص والوصف",
+          "format": "color",
+          "value": "#C4B5FD"
+        },
+        {
+          "id": "accent_color",
+          "type": "string",
+          "label": "اللون البنفسجي الأساسي",
+          "format": "color",
+          "value": "#8D4DFF"
+        },
+        {
+          "id": "accent_light",
+          "type": "string",
+          "label": "اللون البنفسجي الفاتح",
+          "format": "color",
+          "value": "#C8A4FF"
+        },
+        {
+          "id": "card_bg",
+          "type": "string",
+          "label": "خلفية البطاقات",
+          "format": "color",
+          "value": "#1C0D35"
+        },
+        {
+          "id": "border_color",
+          "type": "string",
+          "label": "لون حدود البطاقات",
+          "format": "color",
+          "value": "#54229B"
+        },
+        {
+          "id": "badge_bg",
+          "type": "string",
+          "label": "خلفية شارة التصنيف",
+          "format": "color",
+          "value": "#351766"
+        },
+        {
+          "id": "badge_color",
+          "type": "string",
+          "label": "لون نص شارة التصنيف",
+          "format": "color",
+          "value": "#C8A4FF"
+        },
+        {
+          "id": "control_bg",
+          "type": "string",
+          "label": "خلفية أزرار التنقل",
+          "format": "color",
+          "value": "#1C0D35"
+        },
+        {
+          "id": "control_color",
+          "type": "string",
+          "label": "لون أيقونات التنقل",
+          "format": "color",
+          "value": "#FFFFFF"
+        },
+        {
+          "id": "dot_bg",
+          "type": "string",
+          "label": "لون نقاط التنقل غير النشطة",
+          "format": "color",
+          "value": "#54229B"
+        },
+        {
+          "id": "glow_color",
+          "type": "string",
+          "label": "لون التوهج",
+          "format": "color",
+          "value": "#8D4DFF"
+        }
+      ]
+    },
+    {
+      "title": "عن العطر",
+      "icon": "image",
+      "name": "creed-about",
+      "key": "b82f3a91-6c45-4d17-9e28-a3f761c520bd",
+      "path": "home.creed-about",
+      "image": "https://iili.io/onOomRR.png",
+      "fields": [
+        {
+          "id": "image",
+          "type": "string",
+          "label": "صورة العطر",
+          "format": "image",
+          "value": "https://cdn.salla.sa/form-builder/EMl1Ae8o35qzaG0HvVqz0IpeqcK9uyHliKksscja.jpg"
+        },
+        {
+          "id": "image_alt",
+          "type": "string",
+          "label": "وصف الصورة",
+          "format": "text",
+          "value": "عطر كريد أفينتوس"
+        },
+        {
+          "id": "kicker",
+          "type": "string",
+          "label": "النص الصغير",
+          "format": "text",
+          "value": "عطر القوة والهيبة"
+        },
+        {
+          "id": "title",
+          "type": "string",
+          "label": "العنوان",
+          "format": "text",
+          "value": "كريد أفينتوس"
+        },
+        {
+          "id": "paragraph_1",
+          "type": "string",
+          "label": "الفقرة الأولى",
+          "format": "text",
+          "value": "يُعتبر عطر كريد أفينتوس (Creed Aventus) واحداً من أشهر العطور الرجالية وأكثرها تميزاً في العالم ؛ صُمم ليعكس الثقة، النجاح، والحضور اللافت في جميع المناسبات اليومية والرسمية."
+        },
+        {
+          "id": "paragraph_2",
+          "type": "string",
+          "label": "الفقرة الثانية",
+          "format": "text",
+          "value": "يمتاز بتناغم ساحر بين الفواكه المنعشة والأخشاب المدخنة والمسك الفاخر، ليترك أثراً لا يُنسى أينما ذهبت. متوفر الآن بحجم 100 مل وبسعر خاص قدره 100 ريال فقط."
+        },
+        {
+          "id": "accent_color",
+          "type": "string",
+          "label": "اللون الرئيسي",
+          "format": "color",
+          "value": "#8d4dff"
+        },
+        {
+          "id": "text_color",
+          "type": "string",
+          "label": "لون العنوان",
+          "format": "color",
+          "value": "#ffffff"
+        },
+        {
+          "id": "muted_color",
+          "type": "string",
+          "label": "لون النص",
+          "format": "color",
+          "value": "#ffffff"
+        },
+        {
+          "id": "background_color",
+          "type": "string",
+          "label": "لون الخلفية",
+          "format": "color",
+          "value": "#06030d"
+        },
+        {
+          "id": "image_radius",
+          "type": "string",
+          "label": "استدارة الصورة",
+          "format": "text",
+          "value": "4px"
+        },
+        {
+          "id": "bright_color",
+          "type": "string",
+          "label": "اللون البنفسجي الفاتح",
+          "format": "color",
+          "value": "#c8a4ff"
+        },
+        {
+          "id": "surface_color",
+          "type": "string",
+          "label": "لون خلفية الصورة",
+          "format": "color",
+          "value": "#120824"
+        },
+        {
+          "id": "image_padding",
+          "type": "string",
+          "label": "المسافة الداخلية للصورة",
+          "format": "text",
+          "value": "22px"
+        },
+        {
+          "id": "image_width",
+          "type": "string",
+          "label": "عرض الصورة",
+          "format": "text",
+          "value": "360px"
+        },
+        {
+          "id": "image_glow",
+          "type": "boolean",
+          "label": "تفعيل توهج الصورة",
+          "format": "boolean",
+          "value": false
+        },
+        {
+          "id": "section_padding",
+          "type": "string",
+          "label": "المسافة العلوية والسفلية",
+          "format": "text",
+          "value": "clamp(72px, 11vh, 128px)"
+        },
+        {
+          "id": "animation",
+          "type": "boolean",
+          "label": "تفعيل حركة الظهور",
+          "format": "boolean",
+          "value": false
+        }
+      ]
+    }
+  ]
+}

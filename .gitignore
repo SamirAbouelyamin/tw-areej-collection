@@ -1,0 +1,4 @@
+node_modules/
+dist/
+.salla/
+.DS_Store
