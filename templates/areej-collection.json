@@ -438,7 +438,7 @@
           "type": "string",
           "label": "عنوان القسم الثالث",
           "format": "text",
-          "value": "المسك والعنبر والسنديان "
+          "value": "المسك والعنبر والسنديان"
         },
         {
           "id": "note_3_description",
@@ -619,11 +619,11 @@
       "image": "https://iili.io/onOomRR.png",
       "fields": [
         {
-          "id": "image",
+          "id": "product_image",
           "type": "string",
           "label": "صورة العطر",
           "format": "image",
-          "value": "https://cdn.salla.sa/form-builder/EMl1Ae8o35qzaG0HvVqz0IpeqcK9uyHliKksscja.jpg"
+          "value": "https://iili.io/onOomRR.png"
         },
         {
           "id": "image_alt",
@@ -651,7 +651,7 @@
           "type": "string",
           "label": "الفقرة الأولى",
           "format": "text",
-          "value": "يُعتبر عطر كريد أفينتوس (Creed Aventus) واحداً من أشهر العطور الرجالية وأكثرها تميزاً في العالم ؛ صُمم ليعكس الثقة، النجاح، والحضور اللافت في جميع المناسبات اليومية والرسمية."
+          "value": "يُعتبر عطر كريد أفينتوس (Creed Aventus) واحداً من أشهر العطور الرجالية وأكثرها تميزاً في العالم؛ صُمم ليعكس الثقة، النجاح، والحضور اللافت في جميع المناسبات اليومية والرسمية."
         },
         {
           "id": "paragraph_2",
@@ -708,41 +708,6 @@
           "label": "لون خلفية الصورة",
           "format": "color",
           "value": "#120824"
-        },
-        {
-          "id": "image_padding",
-          "type": "string",
-          "label": "المسافة الداخلية للصورة",
-          "format": "text",
-          "value": "22px"
-        },
-        {
-          "id": "image_width",
-          "type": "string",
-          "label": "عرض الصورة",
-          "format": "text",
-          "value": "360px"
-        },
-        {
-          "id": "image_glow",
-          "type": "boolean",
-          "label": "تفعيل توهج الصورة",
-          "format": "boolean",
-          "value": false
-        },
-        {
-          "id": "section_padding",
-          "type": "string",
-          "label": "المسافة العلوية والسفلية",
-          "format": "text",
-          "value": "clamp(72px, 11vh, 128px)"
-        },
-        {
-          "id": "animation",
-          "type": "boolean",
-          "label": "تفعيل حركة الظهور",
-          "format": "boolean",
-          "value": false
         }
       ]
     }

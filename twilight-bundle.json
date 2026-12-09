@@ -731,6 +731,379 @@
                     "value": "#120824"
                 }
             ]
+        },
+        {
+            "title": "شريط المميزات المتحرك",
+            "icon": "sicon-bolt",
+            "name": "creed-marquee",
+            "key": "e81c5a72-9b34-4d61-a7f2-83c6d1e90542",
+            "path": "home.creed-marquee",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "top_title_1",
+                    "type": "string",
+                    "label": "الشريط الأول - العنوان 1",
+                    "format": "text",
+                    "value": "ثبات عالي"
+                },
+                {
+                    "id": "top_subtitle_1",
+                    "type": "string",
+                    "label": "الشريط الأول - الوصف 1",
+                    "format": "text",
+                    "value": "أكثر من 24 ساعة"
+                },
+                {
+                    "id": "top_title_2",
+                    "type": "string",
+                    "label": "الشريط الأول - العنوان 2",
+                    "format": "text",
+                    "value": "السعر الحصري"
+                },
+                {
+                    "id": "top_subtitle_2",
+                    "type": "string",
+                    "label": "الشريط الأول - الوصف 2",
+                    "format": "text",
+                    "value": "100 ريال فقط"
+                },
+                {
+                    "id": "top_title_3",
+                    "type": "string",
+                    "label": "الشريط الأول - العنوان 3",
+                    "format": "text",
+                    "value": "أناناس وبرغموت"
+                },
+                {
+                    "id": "top_subtitle_3",
+                    "type": "string",
+                    "label": "الشريط الأول - الوصف 3",
+                    "format": "text",
+                    "value": "افتتاحية منعشة"
+                },
+                {
+                    "id": "top_title_4",
+                    "type": "string",
+                    "label": "الشريط الأول - العنوان 4",
+                    "format": "text",
+                    "value": "خشب البتولا"
+                },
+                {
+                    "id": "top_subtitle_4",
+                    "type": "string",
+                    "label": "الشريط الأول - الوصف 4",
+                    "format": "text",
+                    "value": "طابع دخاني فاخر"
+                },
+                {
+                    "id": "top_title_5",
+                    "type": "string",
+                    "label": "الشريط الأول - العنوان 5",
+                    "format": "text",
+                    "value": "مسك وعنبر"
+                },
+                {
+                    "id": "top_subtitle_5",
+                    "type": "string",
+                    "label": "الشريط الأول - الوصف 5",
+                    "format": "text",
+                    "value": "قاعدة ملكية دافئة"
+                },
+                {
+                    "id": "top_title_6",
+                    "type": "string",
+                    "label": "الشريط الأول - العنوان 6",
+                    "format": "text",
+                    "value": "حجم 100 مل"
+                },
+                {
+                    "id": "top_subtitle_6",
+                    "type": "string",
+                    "label": "الشريط الأول - الوصف 6",
+                    "format": "text",
+                    "value": "أو دو بارفيوم"
+                },
+                {
+                    "id": "bottom_title_1",
+                    "type": "string",
+                    "label": "الشريط الثاني - العنوان 1",
+                    "format": "text",
+                    "value": "توصيل سريع"
+                },
+                {
+                    "id": "bottom_subtitle_1",
+                    "type": "string",
+                    "label": "الشريط الثاني - الوصف 1",
+                    "format": "text",
+                    "value": "لجميع المدن"
+                },
+                {
+                    "id": "bottom_title_2",
+                    "type": "string",
+                    "label": "الشريط الثاني - العنوان 2",
+                    "format": "text",
+                    "value": "دفع آمن"
+                },
+                {
+                    "id": "bottom_subtitle_2",
+                    "type": "string",
+                    "label": "الشريط الثاني - الوصف 2",
+                    "format": "text",
+                    "value": "عند الاستلام"
+                },
+                {
+                    "id": "bottom_title_3",
+                    "type": "string",
+                    "label": "الشريط الثاني - العنوان 3",
+                    "format": "text",
+                    "value": "فوحان قوي"
+                },
+                {
+                    "id": "bottom_subtitle_3",
+                    "type": "string",
+                    "label": "الشريط الثاني - الوصف 3",
+                    "format": "text",
+                    "value": "حضور لا يُنسى"
+                },
+                {
+                    "id": "bottom_title_4",
+                    "type": "string",
+                    "label": "الشريط الثاني - العنوان 4",
+                    "format": "text",
+                    "value": "مناسب للإهداء"
+                },
+                {
+                    "id": "bottom_subtitle_4",
+                    "type": "string",
+                    "label": "الشريط الثاني - الوصف 4",
+                    "format": "text",
+                    "value": "تصميم فاخر"
+                },
+                {
+                    "id": "bottom_title_5",
+                    "type": "string",
+                    "label": "الشريط الثاني - العنوان 5",
+                    "format": "text",
+                    "value": "لكل الفصول"
+                },
+                {
+                    "id": "bottom_subtitle_5",
+                    "type": "string",
+                    "label": "الشريط الثاني - الوصف 5",
+                    "format": "text",
+                    "value": "صباحاً ومساءً"
+                },
+                {
+                    "id": "bottom_title_6",
+                    "type": "string",
+                    "label": "الشريط الثاني - العنوان 6",
+                    "format": "text",
+                    "value": "كمية محدودة"
+                },
+                {
+                    "id": "bottom_subtitle_6",
+                    "type": "string",
+                    "label": "الشريط الثاني - الوصف 6",
+                    "format": "text",
+                    "value": "100 ريال فقط"
+                },
+                {
+                    "id": "section_bg",
+                    "type": "string",
+                    "label": "لون خلفية القسم",
+                    "format": "color",
+                    "value": "#0D071A"
+                },
+                {
+                    "id": "text_color",
+                    "type": "string",
+                    "label": "لون العناوين الرئيسية",
+                    "format": "color",
+                    "value": "#F6F2FF"
+                },
+                {
+                    "id": "subtitle_color",
+                    "type": "string",
+                    "label": "لون النصوص الفرعية",
+                    "format": "color",
+                    "value": "#C8A4FF"
+                },
+                {
+                    "id": "tile_background",
+                    "type": "string",
+                    "label": "خلفية البطاقات",
+                    "format": "color",
+                    "value": "#1C0D35"
+                },
+                {
+                    "id": "tile_border",
+                    "type": "string",
+                    "label": "لون حدود البطاقات",
+                    "format": "color",
+                    "value": "#54229B"
+                },
+                {
+                    "id": "tile_hover_border",
+                    "type": "string",
+                    "label": "لون الحدود عند المرور",
+                    "format": "color",
+                    "value": "#C8A4FF"
+                },
+                {
+                    "id": "first_speed",
+                    "type": "number",
+                    "label": "مدة حركة الشريط الأول بالثواني",
+                    "format": "integer",
+                    "value": 30,
+                    "minimum": 10,
+                    "maximum": 100
+                },
+                {
+                    "id": "second_speed",
+                    "type": "number",
+                    "label": "مدة حركة الشريط الثاني بالثواني",
+                    "format": "integer",
+                    "value": 34,
+                    "minimum": 10,
+                    "maximum": 100
+                }
+            ]
+        },
+        {
+            "title": "إحصائيات العطر",
+            "icon": "sicon-chart-bar",
+            "name": "creed-stats",
+            "key": "f39a7b21-6d84-4e52-a918-7c3e5b2d6401",
+            "path": "home.creed-stats",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "stat_1_target",
+                    "type": "number",
+                    "label": "الرقم الأول",
+                    "format": "integer",
+                    "value": 24,
+                    "minimum": 0,
+                    "maximum": 100000
+                },
+                {
+                    "id": "stat_1_suffix",
+                    "type": "string",
+                    "label": "لاحقة الرقم الأول",
+                    "format": "text",
+                    "value": "+"
+                },
+                {
+                    "id": "stat_1_label",
+                    "type": "string",
+                    "label": "عنوان الإحصائية الأولى",
+                    "format": "text",
+                    "value": "ساعة ثبات وفوحان"
+                },
+                {
+                    "id": "stat_2_target",
+                    "type": "number",
+                    "label": "الرقم الثاني",
+                    "format": "integer",
+                    "value": 100,
+                    "minimum": 0,
+                    "maximum": 100000
+                },
+                {
+                    "id": "stat_2_suffix",
+                    "type": "string",
+                    "label": "لاحقة الرقم الثاني",
+                    "format": "text",
+                    "value": " ﷼"
+                },
+                {
+                    "id": "stat_2_label",
+                    "type": "string",
+                    "label": "عنوان الإحصائية الثانية",
+                    "format": "text",
+                    "value": "السعر الحصري"
+                },
+                {
+                    "id": "stat_3_target",
+                    "type": "number",
+                    "label": "الرقم الثالث",
+                    "format": "integer",
+                    "value": 99,
+                    "minimum": 0,
+                    "maximum": 100000
+                },
+                {
+                    "id": "stat_3_suffix",
+                    "type": "string",
+                    "label": "لاحقة الرقم الثالث",
+                    "format": "text",
+                    "value": "%"
+                },
+                {
+                    "id": "stat_3_label",
+                    "type": "string",
+                    "label": "عنوان الإحصائية الثالثة",
+                    "format": "text",
+                    "value": "نسبة رضا العملاء"
+                },
+                {
+                    "id": "section_background",
+                    "type": "string",
+                    "label": "لون خلفية القسم",
+                    "format": "color",
+                    "value": "#120d1c"
+                },
+                {
+                    "id": "card_background",
+                    "type": "string",
+                    "label": "لون خلفية البطاقات",
+                    "format": "color",
+                    "value": "#1c0d35"
+                },
+                {
+                    "id": "card_border",
+                    "type": "string",
+                    "label": "لون إطار البطاقات",
+                    "format": "color",
+                    "value": "#8d4dff"
+                },
+                {
+                    "id": "icon_gradient_start",
+                    "type": "string",
+                    "label": "لون بداية تدرج الأيقونة",
+                    "format": "color",
+                    "value": "#9d63ff"
+                },
+                {
+                    "id": "icon_gradient_end",
+                    "type": "string",
+                    "label": "لون نهاية تدرج الأيقونة",
+                    "format": "color",
+                    "value": "#54229b"
+                },
+                {
+                    "id": "icon_glow",
+                    "type": "string",
+                    "label": "لون توهج الأيقونة",
+                    "format": "color",
+                    "value": "#8d4dff8c"
+                },
+                {
+                    "id": "number_color",
+                    "type": "string",
+                    "label": "لون الأرقام",
+                    "format": "color",
+                    "value": "#f6f2ff"
+                },
+                {
+                    "id": "label_color",
+                    "type": "string",
+                    "label": "لون العناوين",
+                    "format": "color",
+                    "value": "#c8a4ff"
+                }
+            ]
         }
     ],
     "templates": [
