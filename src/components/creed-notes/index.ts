@@ -355,7 +355,6 @@ static styles = css`
     display: block;
     width: 100%;
     direction: rtl;
-    font-family: "Cairo", sans-serif;
     color: var(--notes-title-color, #fff);
   }
 

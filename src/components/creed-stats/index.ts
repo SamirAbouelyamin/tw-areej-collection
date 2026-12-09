@@ -107,7 +107,6 @@ export default class CreedStats extends LitElement {
       width: 100%;
       direction: rtl;
       color: #f6f2ff;
-      font-family: "Cairo", sans-serif;
     }
 
     * {
@@ -193,7 +192,6 @@ export default class CreedStats extends LitElement {
       direction: ltr;
       margin-top: clamp(18px, 2.4vw, 34px);
       color: var(--stats-number-color);
-      font-family: "Cairo", sans-serif;
       font-weight: 900;
       font-size: clamp(52px, 6vw, 104px);
       line-height: 1.2;
@@ -204,7 +202,6 @@ export default class CreedStats extends LitElement {
 
     .stat-label {
       color: var(--stats-label-color);
-      font-family: "Cairo", sans-serif;
       font-weight: 700;
       font-size: clamp(22px, 2.4vw, 36px);
       line-height: 1.5;

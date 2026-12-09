@@ -30,7 +30,7 @@ export default defineConfig({
     sallaTransformPlugin(),
     sallaBuildPlugin(),
     sallaDemoPlugin({
-      components:  ["creed-aventus", "creed-gallery","creed-notes","creed-about","creed-marquee","creed-stats"]
+      components:  [  "creed-header","creed-aventus", "creed-gallery","creed-notes","creed-about","creed-marquee","creed-stats","creed-contact","creed-footer"]
     })
   ]
 });

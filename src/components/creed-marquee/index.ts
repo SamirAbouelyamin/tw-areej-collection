@@ -86,7 +86,6 @@ export default class CreedMarquee extends LitElement {
       display: block;
       width: 100%;
       color: var(--text-color, #f6f2ff);
-      font-family: var(--font-body, "Cairo", sans-serif);
     }
 
     * {

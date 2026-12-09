@@ -12,6 +12,38 @@
     "repository": "https://github.com/SamirAbouelyamin/tw-areej-collection",
     "components": [
         {
+            "title": "الهيدر",
+            "icon": "sicon-layout-header",
+            "name": "الشريط العلوي",
+            "value": "الشريط العلوي",
+            "key": "e82d7f41-9a63-4c5e-8e21-6f3a9d2c7107",
+            "path": "home.creed-header",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "header_logo_url",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط الشعار",
+                    "value": "https://iili.io/ozWCcPV.png"
+                },
+                {
+                    "id": "header_brand_name",
+                    "type": "string",
+                    "format": "text",
+                    "label": "اسم العلامة التجارية بجوار الشعار",
+                    "value": "كريد أفينتوس"
+                },
+                {
+                    "id": "header_menu_text_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص بجوار الشعار ",
+                    "value": "#a99bbd"
+                }
+            ]
+        },
+        {
             "title": "Creed Aventus",
             "icon": "sicon-layout-grid",
             "name": "creed-aventus",
@@ -1102,6 +1134,180 @@
                     "label": "لون العناوين",
                     "format": "color",
                     "value": "#c8a4ff"
+                }
+            ]
+        },
+        {
+            "title": "قسم التواصل",
+            "icon": "sicon-phone",
+            "name": "creed-contact",
+            "key": "b82d7f41-9a63-4c5e-8e21-6f3a9d2c7105",
+            "path": "home.creed-contact",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "contact_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص قسم التواصل",
+                    "value": "جاهز لاقتناء كريد أفينتوس؟ تواصل معنا مباشرة — السعر 100 ريال فقط"
+                },
+                {
+                    "id": "whatsapp_number",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رقم الواتساب مع مفتاح الدولة",
+                    "value": "966500000000"
+                },
+                {
+                    "id": "whatsapp_message",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رسالة الواتساب",
+                    "value": "أرغب بطلب عطر كريد أفينتوس بسعر 100 ريال"
+                },
+                {
+                    "id": "phone_number",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رقم الاتصال مع مفتاح الدولة",
+                    "value": "+966500000000"
+                },
+                {
+                    "id": "contact_background",
+                    "type": "string",
+                    "format": "color",
+                    "label": "خلفية شريط التواصل",
+                    "value": "#1c0d35"
+                },
+                {
+                    "id": "section_background",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم",
+                    "value": "#120d1c"
+                },
+                {
+                    "id": "contact_text_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون النص الأساسي",
+                    "value": "#ffffff"
+                },
+                {
+                    "id": "contact_text_end_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون نهاية تدرج النص",
+                    "value": "#c8a4ff"
+                },
+                {
+                    "id": "contact_border_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون إطار العنصر",
+                    "value": "#8d4dff"
+                },
+                {
+                    "id": "contact_icon_background",
+                    "type": "string",
+                    "format": "color",
+                    "label": "خلفية أزرار التواصل",
+                    "value": "#160b2a"
+                },
+                {
+                    "id": "contact_icon_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون أيقونات التواصل",
+                    "value": "#ffffff"
+                },
+                {
+                    "id": "contact_hover_background",
+                    "type": "string",
+                    "format": "color",
+                    "label": "خلفية الأزرار عند المرور",
+                    "value": "#8d4dff"
+                },
+                {
+                    "id": "contact_glow_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التوهج",
+                    "value": "#8d4dff"
+                }
+            ]
+        },
+        {
+            "title": "تذييل الصفحة",
+            "icon": "sicon-layout-footer",
+            "name": "creed-footer",
+            "key": "d92e7f41-6b53-4c8e-9a21-5f3d8c2b7106",
+            "path": "home.creed-footer",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "footer_brand_name",
+                    "type": "string",
+                    "format": "text",
+                    "label": "اسم العلامة التجارية",
+                    "value": "كريد أفينتوس"
+                },
+                {
+                    "id": "footer_copyright_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص حقوق النشر",
+                    "value": "جميع الحقوق محفوظة"
+                },
+                {
+                    "id": "footer_back_text",
+                    "type": "string",
+                    "format": "text",
+                    "label": "نص رابط العودة للأعلى",
+                    "value": "العودة إلى الأعلى"
+                },
+                {
+                    "id": "footer_back_url",
+                    "type": "string",
+                    "format": "text",
+                    "label": "رابط العودة للأعلى",
+                    "value": "#hero"
+                },
+                {
+                    "id": "footer_background",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم",
+                    "value": "#0d071a"
+                },
+                {
+                    "id": "footer_text_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون نص حقوق النشر",
+                    "value": "#a99bbd"
+                },
+                {
+                    "id": "footer_link_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون رابط العودة للأعلى",
+                    "value": "#c8a4ff"
+                },
+                {
+                    "id": "footer_link_hover_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الرابط عند المرور",
+                    "value": "#ffffff"
+                },
+                {
+                    "id": "footer_border_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الخط الفاصل العلوي",
+                    "value": "#38264e"
                 }
             ]
         }

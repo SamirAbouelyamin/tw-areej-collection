@@ -76,7 +76,6 @@ export default class CreedGallery extends LitElement {
     :host {
       display: block;
       direction: rtl;
-      font-family: "Cairo", sans-serif;
       color: var(--gallery-title-color);
     }
 

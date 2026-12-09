@@ -33,7 +33,6 @@ export default class CreedAventus extends LitElement {
     :host {
       display: block;
       direction: rtl;
-      font-family: "Cairo", sans-serif;
     }
 
     * {
