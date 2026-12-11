@@ -352,7 +352,7 @@
         },
         {
             "title": "مكونات المنتج",
-            "icon": "sicon-layers",
+            "icon": "sicon-list",
             "name": "creed-notes",
             "key": "d92c61e8-7a45-4f31-bc82-9e3a6d14f520",
             "path": "home.creed-notes",
