@@ -665,7 +665,7 @@
         },
         {
             "title": "عن المنتج",
-            "icon": "info",
+            "icon": "sicon-info",
             "name": "creed-about",
             "key": "b82f3a91-6c45-4d17-9e28-a3f761c520bd",
             "path": "home.creed-about",
