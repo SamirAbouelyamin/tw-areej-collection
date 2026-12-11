@@ -664,7 +664,7 @@
             "reverse": false
         },
         {
-            "title": "عن العطر",
+            "title": "عن المنتج",
             "icon": "image",
             "name": "creed-about",
             "key": "b82f3a91-6c45-4d17-9e28-a3f761c520bd",
@@ -1003,7 +1003,7 @@
             ]
         },
         {
-            "title": "إحصائيات العطر",
+            "title": "إحصائيات ",
             "icon": "sicon-chart-bar",
             "name": "creed-stats",
             "key": "f39a7b21-6d84-4e52-a918-7c3e5b2d6401",
@@ -1239,7 +1239,7 @@
             ]
         },
         {
-            "title": "تذييل الصفحة",
+            "title":"الفوتر (الجزء السفلي من الصفحة)",
             "icon": "sicon-layout-footer",
             "name": "creed-footer",
             "key": "d92e7f41-6b53-4c8e-9a21-5f3d8c2b7106",

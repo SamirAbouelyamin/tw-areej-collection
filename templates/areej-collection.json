@@ -636,7 +636,7 @@
       ]
     },
     {
-      "title": "عن العطر",
+      "title": "عن المنتج",
       "icon": "image",
       "name": "creed-about",
       "key": "b82f3a91-6c45-4d17-9e28-a3f761c520bd",
@@ -975,7 +975,7 @@
       ]
     },
     {
-      "title": "إحصائيات العطر",
+      "title": "إحصائيات ",
       "icon": "sicon-chart-bar",
       "name": "creed-stats",
       "key": "f39a7b21-6d84-4e52-a918-7c3e5b2d6401",

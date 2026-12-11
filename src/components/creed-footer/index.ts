@@ -67,7 +67,7 @@ export default class CreedFooter extends LitElement {
       flex-wrap: wrap;
       gap: 12px;
       width: 100%;
-      max-width: 1240px;
+      max-width: 100%;
       margin-inline: auto;
       padding: 32px clamp(16px, 4vw, 48px) 40px;
       background: var(--footer-bg);

@@ -89,13 +89,11 @@ export default class CreedContact extends LitElement {
 
     .contact {
       width: 100%;
-      max-width: 1240px;
+      max-width: 100%;
       margin-inline: auto;
       padding: 8px clamp(16px, 4vw, 48px) 36px;
       scroll-margin-top: 100px;
-
       background-color: var(--contact-section-bg, #120d1c);
-
       opacity: 0;
       transform: translateY(40px);
       transition:
