@@ -153,8 +153,8 @@
             ]
         },
         {
-            "title": "Creed Gallery",
-            "icon": "sicon-images",
+            "title": "معرض الصور",
+            "icon": "sicon-image",
             "name": "creed-gallery",
             "key": "b82d1a65-4c39-48e7-a613-9f5c2d7e8104",
             "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
