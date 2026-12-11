@@ -766,7 +766,7 @@
         },
         {
             "title": "شريط المميزات المتحرك",
-            "icon": "sicon-bolt",
+           "icon": "sicon-sparkles",
             "name": "creed-marquee",
             "key": "e81c5a72-9b34-4d61-a7f2-83c6d1e90542",
             "path": "home.creed-marquee",
