@@ -13,11 +13,11 @@
     "components": [
         {
             "title": "الهيدر",
-            "icon": "sicon-layout-header",
-            "name": "الشريط العلوي",
-            "value": "الشريط العلوي",
-            "key": "e82d7f41-9a63-4c5e-8e21-6f3a9d2c7107",
+            "icon": "sicon-menu",
+            "name": "creed-header",
+            "value": "الهيدر",
             "path": "home.creed-header",
+            "key": "e82d7f41-9a63-4c5e-8e21-6f3a9d2c7107",
             "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
             "fields": [
                 {
