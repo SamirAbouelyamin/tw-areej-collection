@@ -2,6 +2,13 @@
   "id": "cf7f3026-cd51-4a76-84b6-34af24f433ae",
   "components": [
     {
+      "title": "الهيدر",
+      "icon": "sicon-menu",
+      "name": "creed-header",
+      "value": "الهيدر",
+      "path": "home.creed-header",
+      "key": "e82d7f41-9a63-4c5e-8e21-6f3a9d2c7107",
+      "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
       "fields": [
         {
           "id": "header_logo_url",
@@ -27,8 +34,8 @@
       ]
     },
     {
-      "title": "Creed Aventus",
-      "icon": "sicon-layout-grid",
+      "title": "واجهة المنتج الرئيسية",
+      "icon": "sicon-home",
       "name": "creed-aventus",
       "key": "a343a126-1957-43b6-b963-e81f4a09b7ee",
       "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
@@ -136,8 +143,8 @@
       ]
     },
     {
-      "title": "Creed Gallery",
-      "icon": "sicon-images",
+      "title": "معرض الصور",
+      "icon": "sicon-image",
       "name": "creed-gallery",
       "key": "b82d1a65-4c39-48e7-a613-9f5c2d7e8104",
       "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
@@ -334,11 +341,8 @@
       ]
     },
     {
-      "title": {
-        "ar": "كريد نوتس",
-        "en": "Creed Notes"
-      },
-      "icon": "sicon-layers",
+      "title": "مكونات المنتج",
+      "icon": "sicon-list",
       "name": "creed-notes",
       "key": "d92c61e8-7a45-4f31-bc82-9e3a6d14f520",
       "path": "home.creed-notes",
@@ -637,7 +641,7 @@
     },
     {
       "title": "عن المنتج",
-      "icon": "image",
+      "icon": "sicon-info",
       "name": "creed-about",
       "key": "b82f3a91-6c45-4d17-9e28-a3f761c520bd",
       "path": "home.creed-about",
@@ -738,7 +742,7 @@
     },
     {
       "title": "شريط المميزات المتحرك",
-      "icon": "sicon-bolt",
+      "icon": "sicon-flash",
       "name": "creed-marquee",
       "key": "e81c5a72-9b34-4d61-a7f2-83c6d1e90542",
       "path": "home.creed-marquee",
@@ -1211,8 +1215,8 @@
       ]
     },
     {
-      "title": "تذييل الصفحة",
-      "icon": "sicon-layout-footer",
+      "title": "الفوتر (الجزء السفلي من الصفحة)",
+      "icon": "sicon-menu",
       "name": "creed-footer",
       "key": "d92e7f41-6b53-4c8e-9a21-5f3d8c2b7106",
       "path": "home.creed-footer",
@@ -1280,6 +1284,252 @@
           "format": "color",
           "label": "لون الخط الفاصل العلوي",
           "value": "#38264e"
+        }
+      ]
+    },
+    {
+      "title": "مميزات العطر",
+      "icon": "sicon-info",
+      "name": "creed-features",
+      "key": "f13b7a91-6c45-4d17-9e28-a3f761c520bd",
+      "path": "home.creed-features",
+      "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+      "fields": [
+        {
+          "id": "section_title",
+          "type": "string",
+          "label": "عنوان القسم",
+          "value": "مميزات العطر العطر"
+        },
+        {
+          "id": "subtitle",
+          "type": "string",
+          "label": "الوصف أسفل العنوان",
+          "value": "اكتشف ما يجعل هذه التجربة العطرية مختلفة."
+        },
+        {
+          "id": "product_image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة المنتج الرئيسية",
+          "value": "https://iili.io/onOomRR.png"
+        },
+        {
+          "id": "feature_1_image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة الميزة الأولى",
+          "value": "https://cdn.salla.sa/form-builder/EMl1Ae8o35qzaG0HvVqz0IpeqcK9uyHliKksscja.jpg"
+        },
+        {
+          "id": "feature_1_icon",
+          "type": "string",
+          "label": "أيقونة الميزة الأولى",
+          "value": "✦"
+        },
+        {
+          "id": "feature_1_title",
+          "type": "string",
+          "label": "عنوان الميزة الأولى",
+          "value": "تركيبة فاخرة"
+        },
+        {
+          "id": "feature_1_description",
+          "type": "string",
+          "label": "وصف الميزة الأولى",
+          "value": "مكونات مختارة بعناية لتجربة عطرية مميزة."
+        },
+        {
+          "id": "feature_2_image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة الميزة الثانية",
+          "value": "https://cdn.salla.sa/form-builder/EMl1Ae8o35qzaG0HvVqz0IpeqcK9uyHliKksscja.jpg"
+        },
+        {
+          "id": "feature_2_icon",
+          "type": "string",
+          "label": "أيقونة الميزة الثانية",
+          "value": "◷"
+        },
+        {
+          "id": "feature_2_title",
+          "type": "string",
+          "label": "عنوان الميزة الثانية",
+          "value": "ثبات مميز"
+        },
+        {
+          "id": "feature_2_description",
+          "type": "string",
+          "label": "وصف الميزة الثانية",
+          "value": "رائحة تدوم وتترك أثرًا أنيقًا."
+        },
+        {
+          "id": "feature_3_image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة الميزة الثالثة",
+          "value": "https://cdn.salla.sa/form-builder/EMl1Ae8o35qzaG0HvVqz0IpeqcK9uyHliKksscja.jpg"
+        },
+        {
+          "id": "feature_3_icon",
+          "type": "string",
+          "label": "أيقونة الميزة الثالثة",
+          "value": "◇أيقونة الميزة الثالثة"
+        },
+        {
+          "id": "feature_3_title",
+          "type": "string",
+          "label": "عنوان الميزة الثالثة",
+          "value": "نفحات متوازنة"
+        },
+        {
+          "id": "feature_3_description",
+          "type": "string",
+          "label": "وصف الميزة الثالثة",
+          "value": "تناغم بين النفحات يمنح العطر طابعًا خاصًا."
+        },
+        {
+          "id": "feature_4_image",
+          "type": "string",
+          "format": "image",
+          "label": "صورة الميزة الرابعة",
+          "value": "https://cdn.salla.sa/form-builder/EMl1Ae8o35qzaG0HvVqz0IpeqcK9uyHliKksscja.jpg"
+        },
+        {
+          "id": "feature_4_icon",
+          "type": "string",
+          "label": "أيقونة الميزة الرابعة",
+          "value": "أيقونة الميزة الثالثة"
+        },
+        {
+          "id": "feature_4_title",
+          "type": "string",
+          "label": "عنوان الميزة الرابعة",
+          "value": "أناقة لكل وقت"
+        },
+        {
+          "id": "feature_4_description",
+          "type": "string",
+          "label": "وصف الميزة الرابعة",
+          "value": "اختيار مناسب لإطلالتك اليومية ومناسباتك."
+        },
+        {
+          "id": "background",
+          "type": "string",
+          "format": "color",
+          "label": "لون خلفية القسم",
+          "value": "#0d071a"
+        },
+        {
+          "id": "title_color",
+          "type": "string",
+          "format": "color",
+          "label": "لون عنوان القسم",
+          "value": "#f6f2ff"
+        },
+        {
+          "id": "subtitle_color",
+          "type": "string",
+          "format": "color",
+          "label": "لون الوصف",
+          "value": "#c8a4ff"
+        },
+        {
+          "id": "card_background",
+          "type": "string",
+          "format": "color",
+          "label": "خلفية بطاقات المميزات",
+          "value": "#1c0d35"
+        },
+        {
+          "id": "card_border",
+          "type": "string",
+          "format": "color",
+          "label": "لون حدود البطاقات",
+          "value": "#f1f1f2"
+        },
+        {
+          "id": "card_title_color",
+          "type": "string",
+          "format": "color",
+          "label": "لون عناوين المميزات",
+          "value": "#f6f2ff"
+        },
+        {
+          "id": "card_text_color",
+          "type": "string",
+          "format": "color",
+          "label": "لون وصف المميزات",
+          "value": "#d0c6df"
+        },
+        {
+          "id": "accent_color",
+          "type": "string",
+          "format": "color",
+          "label": "لون الأيقونات",
+          "value": "#8d4dff"
+        },
+        {
+          "id": "icon_background",
+          "type": "string",
+          "format": "color",
+          "label": "خلفية الأيقونات",
+          "value": "#f1eaff"
+        },
+        {
+          "id": "card_radius",
+          "type": "number",
+          "format": "integer",
+          "label": "استدارة البطاقات",
+          "value": 16,
+          "minimum": 0,
+          "maximum": 40
+        },
+        {
+          "id": "product_radius",
+          "type": "number",
+          "format": "integer",
+          "label": "استدارة صورة المنتج",
+          "value": 16,
+          "minimum": 0,
+          "maximum": 40
+        },
+        {
+          "id": "space_top",
+          "type": "number",
+          "format": "integer",
+          "label": "المسافة العلوية للكمبيوتر",
+          "value": 64,
+          "minimum": 0,
+          "maximum": 200
+        },
+        {
+          "id": "space_bottom",
+          "type": "number",
+          "format": "integer",
+          "label": "المسافة السفلية للكمبيوتر",
+          "value": 64,
+          "minimum": 0,
+          "maximum": 200
+        },
+        {
+          "id": "space_top_mobile",
+          "type": "number",
+          "format": "integer",
+          "label": "المسافة العلوية للجوال",
+          "value": 40,
+          "minimum": 0,
+          "maximum": 150
+        },
+        {
+          "id": "space_bottom_mobile",
+          "type": "number",
+          "format": "integer",
+          "label": "المسافة السفلية للجوال",
+          "value": 40,
+          "minimum": 0,
+          "maximum": 150
         }
       ]
     }
