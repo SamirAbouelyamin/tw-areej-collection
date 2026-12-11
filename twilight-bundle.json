@@ -44,9 +44,9 @@
             ]
         },
         {
-            "title": "Creed Aventus",
-            "icon": "sicon-layout-grid",
-            "name": "creed-aventus",
+        "title": "واجهة المنتج الرئيسية",
+"icon": "sicon-home",
+"name": "creed-aventus",
             "key": "a343a126-1957-43b6-b963-e81f4a09b7ee",
             "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
             "fields": [
