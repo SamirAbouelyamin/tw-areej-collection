@@ -1240,7 +1240,7 @@
         },
         {
             "title":"الفوتر (الجزء السفلي من الصفحة)",
-            "icon": "sicon-layout-footer",
+            "icon": "sicon-menu",
             "name": "creed-footer",
             "key": "d92e7f41-6b53-4c8e-9a21-5f3d8c2b7106",
             "path": "home.creed-footer",
