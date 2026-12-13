@@ -78,3 +78,4 @@ node_modules/
 dist/
 .salla/
 .DS_Store
+.salla-preview.json
