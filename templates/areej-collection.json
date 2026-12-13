@@ -1502,45 +1502,6 @@
       ]
     },
     {
-      "title": "صورة ونص",
-      "icon": "sicon-image",
-      "name": "creed-image-text",
-      "key": "e7a91c42-5d83-4b61-9f20-6a8d3c72b510",
-      "path": "home.creed-image-text",
-      "image": "https://iili.io/onOomRR.png",
-      "fields": [
-        {
-          "id": "image",
-          "type": "string",
-          "label": "صورة القسم",
-          "format": "image",
-          "value": "https://cdn.salla.sa/form-builder/EMl1Ae8o35qzaG0HvVqz0IpeqcK9uyHliKksscja.jpg",
-          "required": true
-        },
-        {
-          "id": "image_alt",
-          "type": "string",
-          "label": "الوصف البديل للصورة",
-          "format": "text",
-          "value": "وصف الصورة"
-        },
-        {
-          "id": "title",
-          "type": "string",
-          "label": "عنوان القسم",
-          "format": "text",
-          "value": "اكتشف تفاصيل الفخامة"
-        },
-        {
-          "id": "description",
-          "type": "string",
-          "label": "وصف القسم",
-          "format": "textarea",
-          "value": "تجربة استثنائية تجمع بين الأناقة والتفاصيل التي تصنع الفرق."
-        }
-      ]
-    },
-    {
       "title": "الفوتر (الجزء السفلي من الصفحة)",
       "icon": "sicon-menu",
       "name": "creed-footer",
