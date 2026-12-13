@@ -1,131 +1,308 @@
 
 import { css, html, LitElement } from "lit";
+import { keyed } from "lit/directives/keyed.js";
 
 type FeatureItem = {
-  image?: string;
-  title?: string;
-  description?: string;
-  side?: "left" | "right";
+  image: string;
+  title: string;
+  description: string;
+  side: "left" | "right";
+  top: number;
 };
 
-type FeaturesConfig = {
-  section_title?: string;
-  subtitle?: string;
-  product_image?: string;
-  product_image_alt?: string;
-
-  background?: string;
-  title_color?: string;
-  subtitle_color?: string;
-  card_background?: string;
-  card_border?: string;
-  card_title_color?: string;
-  card_text_color?: string;
-  accent_color?: string;
-
-  feature_1_image?: string;
-  feature_1_title?: string;
-  feature_1_description?: string;
-
-  feature_2_image?: string;
-  feature_2_title?: string;
-  feature_2_description?: string;
-
-  feature_3_image?: string;
-  feature_3_title?: string;
-  feature_3_description?: string;
-
-  feature_4_image?: string;
-  feature_4_title?: string;
-  feature_4_description?: string;
-};
+type Settings = Record<string, unknown>;
 
 export default class CreedFeatures extends LitElement {
   static properties = {
     config: { type: Object },
+    data: { type: Object },
+    failedImages: { state: true },
   };
 
-  declare config: FeaturesConfig | string | undefined;
+  declare config: Settings | string | undefined;
+  declare data: Settings | string | undefined;
+  declare failedImages: Set<string>;
 
   constructor() {
     super();
     this.config = {};
+    this.data = {};
+    this.failedImages = new Set();
   }
 
   // =========================================
   // CONFIG
   // =========================================
 
-  private get settings(): FeaturesConfig {
-    if (typeof this.config === "string") {
+  private parseObject(value: unknown): Settings {
+    if (typeof value === "string") {
       try {
-        return JSON.parse(this.config);
+        value = JSON.parse(value);
       } catch {
         return {};
       }
     }
 
-    return this.config || {};
+    return value && typeof value === "object" && !Array.isArray(value)
+      ? (value as Settings)
+      : {};
+  }
+
+  private isEmpty(value: unknown): boolean {
+    if (value == null) return true;
+
+    if (typeof value === "string") {
+      return !value.trim();
+    }
+
+    if (Array.isArray(value)) {
+      return value.length === 0 || value.every((item) => this.isEmpty(item));
+    }
+
+    if (typeof value === "object") {
+      const values = Object.values(value as Settings);
+
+      return (
+        values.length === 0 ||
+        values.every((item) => this.isEmpty(item))
+      );
+    }
+
+    return false;
+  }
+
+  private readFields(fields: unknown): Settings {
+    const result: Settings = {};
+
+    if (!Array.isArray(fields)) return result;
+
+    for (const field of fields) {
+      if (!field || typeof field !== "object") continue;
+
+      const item = field as Settings;
+
+      if (typeof item.id === "string") {
+        result[item.id] = item.value;
+      }
+    }
+
+    return result;
+  }
+
+  private get settings(): Settings {
+    const config = this.parseObject(this.config);
+    const data = this.parseObject(this.data);
+
+    const sources: Settings[] = [
+      this.readFields(data.fields),
+      this.readFields(config.fields),
+      data,
+      this.parseObject(data.settings),
+      this.parseObject(config.data),
+      this.parseObject(config.config),
+      this.parseObject(config.settings),
+      config,
+    ];
+
+    const result: Settings = {};
+
+    for (const source of sources) {
+      for (const [key, value] of Object.entries(source)) {
+        if (this.isEmpty(value) && !this.isEmpty(result[key])) {
+          continue;
+        }
+
+        result[key] = value;
+      }
+    }
+
+    return result;
+  }
+
+  private getText(value: unknown, fallback = ""): string {
+    if (typeof value === "string") {
+      return value.trim() || fallback;
+    }
+
+    const localized = this.parseObject(value);
+
+    const lang =
+      typeof document !== "undefined"
+        ? document.documentElement.lang?.slice(0, 2) || "ar"
+        : "ar";
+
+    const text =
+      localized[lang] ??
+      localized.ar ??
+      localized.en;
+
+    return typeof text === "string"
+      ? text.trim() || fallback
+      : fallback;
+  }
+
+  // =========================================
+  // IMAGE URL
+  // =========================================
+
+  private looksLikeUrl(value: string): boolean {
+    return (
+      /^(https?:)?\/\//i.test(value) ||
+      /^(data:image\/|blob:|\/|\.\/)/i.test(value) ||
+      /\.(png|jpe?g|webp|gif|svg|avif)(\?.*)?$/i.test(value)
+    );
+  }
+
+  private getImageUrl(value: unknown, depth = 0): string {
+    if (depth > 8 || value == null) return "";
+
+    if (typeof value === "string") {
+      const text = value.trim();
+
+      if (!text) return "";
+
+      if (/^[\[{"]/.test(text)) {
+        try {
+          const parsed = JSON.parse(text);
+          return this.getImageUrl(parsed, depth + 1);
+        } catch {
+          return "";
+        }
+      }
+
+      return this.looksLikeUrl(text) ? text : "";
+    }
+
+    if (typeof value !== "object") return "";
+
+    const object = value as Settings;
+
+    const preferredKeys = [
+      "url",
+      "original_url",
+      "secure_url",
+      "image_url",
+      "file_url",
+      "download_url",
+      "src",
+      "path",
+      "value",
+      "image",
+      "file",
+    ];
+
+    const keys = Array.isArray(value)
+      ? Object.keys(value)
+      : [
+          ...new Set([
+            ...preferredKeys,
+            ...Object.keys(object),
+          ]),
+        ];
+
+    for (const key of keys) {
+      const nestedValue = (value as Record<string, unknown>)[key];
+      const url = this.getImageUrl(nestedValue, depth + 1);
+
+      if (url) return url;
+    }
+
+    return "";
+  }
+
+  private pickImage(config: Settings, id: string): string {
+    const manualUrl = this.getImageUrl(config[`${id}_url`]);
+
+    if (manualUrl) return manualUrl;
+
+    return this.getImageUrl(config[id]);
+  }
+
+  private handleImageError(url: string): void {
+    this.failedImages = new Set([
+      ...this.failedImages,
+      url,
+    ]);
+
+    console.warn(
+      "[Creed Features] Failed to load image:",
+      url
+    );
+  }
+
+  private renderImage(
+    url: string,
+    alt: string,
+    className: string,
+    loading: "eager" | "lazy"
+  ) {
+    return keyed(
+      url,
+      html`
+        <img
+          class=${className}
+          src=${url}
+          alt=${alt}
+          loading=${loading}
+          decoding="async"
+          @error=${() => this.handleImageError(url)}
+        />
+      `
+    );
   }
 
   // =========================================
   // FEATURES
   // =========================================
 
-  private get features(): FeatureItem[] {
-    const config = this.settings;
+  private getFeatures(config: Settings): FeatureItem[] {
+    const positions = [8, 18, 82, 92];
 
-    const features: FeatureItem[] = [
-      {
-        image: config.feature_1_image,
-        title: config.feature_1_title,
-        description: config.feature_1_description,
-        side: "left",
-      },
-      {
-        image: config.feature_2_image,
-        title: config.feature_2_title,
-        description: config.feature_2_description,
-        side: "right",
-      },
-      {
-        image: config.feature_3_image,
-        title: config.feature_3_title,
-        description: config.feature_3_description,
-        side: "left",
-      },
-      {
-        image: config.feature_4_image,
-        title: config.feature_4_title,
-        description: config.feature_4_description,
-        side: "right",
-      },
-    ];
+    return [1, 2, 3, 4]
+      .map((n): FeatureItem => ({
+        image: this.pickImage(
+          config,
+          `feature_${n}_image`
+        ),
 
-    return features.filter(
-      (feature) =>
-        feature.title?.trim() ||
-        feature.description?.trim() ||
-        feature.image?.trim()
-    );
+        title: this.getText(
+          config[`feature_${n}_title`]
+        ),
+
+        description: this.getText(
+          config[`feature_${n}_description`]
+        ),
+
+        side: n % 2 ? "left" : "right",
+        top: positions[n - 1],
+      }))
+      .filter(
+        (feature) =>
+          feature.title ||
+          feature.description ||
+          feature.image
+      );
   }
 
   // =========================================
-  // STYLE VARIABLES
+  // SECTION STYLE
   // =========================================
 
-  private get sectionStyle() {
-    const config = this.settings;
+  private getSectionStyle(config: Settings): string {
+    const color = (key: string, fallback: string) =>
+      this.getText(config[key], fallback);
 
     return `
-      --pf-bg: ${config.background || "#f5f4f2"};
-      --pf-title: ${config.title_color || "#14181f"};
-      --pf-subtitle: ${config.subtitle_color || "#5b6573"};
-      --pf-card-bg: ${config.card_background || "#ffffff"};
-      --pf-card-border: ${config.card_border || "#f1f1f2"};
-      --pf-card-title: ${config.card_title_color || "#14181f"};
-      --pf-card-text: ${config.card_text_color || "#6b7280"};
-      --pf-accent: ${config.accent_color || "#8d4dff"};
+      --pf-bg: ${color("background", "#f5f4f2")};
+      --pf-title: ${color("title_color", "#14181f")};
+      --pf-subtitle: ${color("subtitle_color", "#5b6573")};
+
+      --pf-card-bg: ${color("card_background", "#ffffff")};
+      --pf-card-border: ${color("card_border", "#f1f1f2")};
+      --pf-card-title: ${color("card_title_color", "#14181f")};
+      --pf-card-text: ${color("card_text_color", "#6b7280")};
+
+      --pf-accent: ${color("accent_color", "#8d4dff")};
     `;
   }
 
@@ -158,7 +335,7 @@ export default class CreedFeatures extends LitElement {
       margin: 0 auto;
     }
 
-    /* Header */
+    /* عنوان القسم */
 
     .pf-header {
       text-align: center;
@@ -179,17 +356,17 @@ export default class CreedFeatures extends LitElement {
       color: var(--pf-subtitle);
       font-size: 15px;
       line-height: 1.9;
-      text-align: center;
     }
 
-    /* =====================================
-       MAIN STAGE
-    ===================================== */
+    /* منطقة المنتج والبطاقات */
 
     .pf-stage {
       position: relative;
       display: grid;
-      grid-template-columns: minmax(0, 1fr) minmax(260px, 340px) minmax(0, 1fr);
+      grid-template-columns:
+        minmax(0, 1fr)
+        minmax(260px, 340px)
+        minmax(0, 1fr);
       align-items: center;
       column-gap: 34px;
       width: 100%;
@@ -198,9 +375,7 @@ export default class CreedFeatures extends LitElement {
       margin: 0 auto;
     }
 
-    /* =====================================
-       PRODUCT CENTER
-    ===================================== */
+    /* صورة المنتج */
 
     .pf-product-wrap {
       position: relative;
@@ -221,13 +396,13 @@ export default class CreedFeatures extends LitElement {
       height: 100%;
       object-fit: contain;
       object-position: center;
-      border-radius: 0;
-      filter: drop-shadow(0 18px 35px rgba(0, 0, 0, 0.12));
+      border-radius: 16px;
+      filter: drop-shadow(
+        0 18px 35px rgba(0, 0, 0, 0.12)
+      );
     }
 
-    /* =====================================
-       FEATURE POSITIONS
-    ===================================== */
+    /* مواقع البطاقات */
 
     .pf-pin {
       position: absolute;
@@ -244,78 +419,68 @@ export default class CreedFeatures extends LitElement {
       right: 0;
     }
 
-    /* =====================================
-       CONNECTOR LINES
-    ===================================== */
+    /* الأسهم */
 
     .pf-pin::after {
       content: "";
       position: absolute;
       top: 50%;
       width: 34px;
-      height: 1px;
+      height: 8px;
       background: var(--pf-accent);
-      opacity: 0.65;
+      opacity: 0.75;
       transform: translateY(-50%);
       pointer-events: none;
     }
-
-    /* Left cards connect toward center */
 
     .pf-pin[data-side="left"]::after {
       right: -34px;
+      clip-path: polygon(
+        0 40%,
+        82% 40%,
+        82% 0,
+        100% 50%,
+        82% 100%,
+        82% 60%,
+        0 60%
+      );
     }
-
-    /* Right cards connect toward center */
 
     .pf-pin[data-side="right"]::after {
       left: -34px;
+      clip-path: polygon(
+        18% 0,
+        18% 40%,
+        100% 40%,
+        100% 60%,
+        18% 60%,
+        18% 100%,
+        0 50%
+      );
     }
 
-    /* Connector endpoint */
-
-    .pf-pin::before {
-      content: "";
-      position: absolute;
-      top: 50%;
-      z-index: 3;
-      width: 7px;
-      height: 7px;
-      border: 1px solid var(--pf-accent);
-      border-radius: 50%;
-      background: var(--pf-bg);
-      transform: translateY(-50%);
-      pointer-events: none;
-    }
-
-    .pf-pin[data-side="left"]::before {
-      right: -38px;
-    }
-
-    .pf-pin[data-side="right"]::before {
-      left: -38px;
-    }
-
-    /* =====================================
-       FEATURE CARD
-    ===================================== */
+    /* البطاقة */
 
     .pf-card {
       position: relative;
       width: 100%;
       min-height: 100px;
+
       display: flex;
       flex-direction: row;
+      direction: ltr;
       align-items: center;
       justify-content: center;
       gap: 12px;
+
       padding: 15px 17px;
+
       background: var(--pf-card-bg);
       border: 1px solid var(--pf-card-border);
-      border-radius: 16px;
+      border-radius: 40px;
+
       box-shadow: 0 8px 28px rgba(20, 24, 31, 0.08);
-      backdrop-filter: blur(12px);
-      -webkit-backdrop-filter: blur(12px);
+
       transition:
         transform 0.3s ease,
         box-shadow 0.3s ease;
@@ -326,16 +491,14 @@ export default class CreedFeatures extends LitElement {
       box-shadow: 0 12px 32px rgba(20, 24, 31, 0.12);
     }
 
-    /* Thumbnail */
+    /* صورة الميزة */
 
     .pf-thumb {
       width: 48px;
       height: 48px;
       flex: 0 0 48px;
-      display: block;
       overflow: hidden;
       border-radius: 50%;
-      background: transparent;
     }
 
     .pf-thumb img {
@@ -343,44 +506,36 @@ export default class CreedFeatures extends LitElement {
       width: 100%;
       height: 100%;
       object-fit: cover;
-      border-radius: 50%;
     }
 
-    /* Card content */
+    /* النص */
 
     .pf-card-content {
       flex: 1;
       min-width: 0;
       display: flex;
       flex-direction: column;
-      align-items: center;
-      justify-content: center;
       gap: 3px;
+      direction: rtl;
       text-align: center;
     }
 
     .pf-card-title {
-      width: 100%;
       margin: 0;
       color: var(--pf-card-title);
       font-size: 16px;
       font-weight: 800;
       line-height: 1.6;
-      text-align: center;
     }
 
     .pf-card-text {
-      width: 100%;
       margin: 0;
       color: var(--pf-card-text);
       font-size: 13px;
       line-height: 1.8;
-      text-align: center;
     }
 
-    /* =====================================
-       MOBILE
-    ===================================== */
+    /* الجوال */
 
     @media (max-width: 700px) {
       .pf {
@@ -400,8 +555,6 @@ export default class CreedFeatures extends LitElement {
       }
 
       .pf-product-wrap {
-        position: relative;
-        order: 0;
         width: min(75%, 300px);
         height: 320px;
         margin: 0 auto 12px;
@@ -411,14 +564,13 @@ export default class CreedFeatures extends LitElement {
       .pf-pin[data-side="left"],
       .pf-pin[data-side="right"] {
         position: relative;
-        top: auto;
+        top: auto !important;
         left: auto;
         right: auto;
         width: 100%;
         transform: none;
       }
 
-      .pf-pin::before,
       .pf-pin::after {
         display: none;
       }
@@ -426,7 +578,6 @@ export default class CreedFeatures extends LitElement {
       .pf-card {
         min-height: 0;
         padding: 14px;
-        gap: 12px;
       }
 
       .pf-thumb {
@@ -438,20 +589,16 @@ export default class CreedFeatures extends LitElement {
       .pf-card-title {
         font-size: 15px;
       }
-
-      .pf-card-text {
-        font-size: 13px;
-      }
     }
 
     @media (max-width: 420px) {
+      .pf {
+        padding-inline: 13px;
+      }
+
       .pf-product-wrap {
         width: 78%;
         height: 290px;
-      }
-
-      .pf {
-        padding-inline: 13px;
       }
     }
 
@@ -469,15 +616,31 @@ export default class CreedFeatures extends LitElement {
   render() {
     const config = this.settings;
 
-    const sectionTitle = config.section_title?.trim();
-    const subtitle = config.subtitle?.trim();
-    const productImage = config.product_image?.trim();
-    const productImageAlt = config.product_image_alt?.trim();
+    const sectionTitle = this.getText(
+      config.section_title
+    );
 
-    const positions = [8, 18, 82, 92];
+    const subtitle = this.getText(
+      config.subtitle
+    );
+
+    const productImage = this.pickImage(
+      config,
+      "product_image"
+    );
+
+    const productImageAlt = this.getText(
+      config.product_image_alt,
+      sectionTitle || "صورة المنتج"
+    );
+
+    const features = this.getFeatures(config);
 
     return html`
-      <section class="pf" style=${this.sectionStyle}>
+      <section
+        class="pf"
+        style=${this.getSectionStyle(config)}
+      >
         <div class="pf-inner">
 
           ${sectionTitle || subtitle
@@ -504,67 +667,107 @@ export default class CreedFeatures extends LitElement {
 
           <div class="pf-stage">
 
-            ${productImage
+            ${productImage &&
+            !this.failedImages.has(productImage)
               ? html`
                   <div class="pf-product-wrap">
-                    <img
-                      class="pf-product"
-                      src=${productImage}
-                      alt=${productImageAlt || ""}
-                      loading="lazy"
-                      decoding="async"
-                    />
+                    ${this.renderImage(
+                      productImage,
+                      productImageAlt,
+                      "pf-product",
+                      "eager"
+                    )}
                   </div>
                 `
               : ""}
 
-            ${this.features.map((feature, index) => {
-              const position = positions[index] ?? 50;
-
-              return html`
+            ${features.map(
+              (feature) => html`
                 <div
                   class="pf-pin"
-                  data-side=${feature.side || "left"}
-                  style=${`top: ${position}%`}
+                  data-side=${feature.side}
+                  style=${`top: ${feature.top}%`}
                 >
                   <article class="pf-card">
 
-                    ${feature.image?.trim()
+                    ${feature.side === "left"
                       ? html`
-                          <span class="pf-thumb">
-                            <img
-                              src=${feature.image}
-                              alt=${feature.title || ""}
-                              loading="lazy"
-                              decoding="async"
-                            />
-                          </span>
+                          ${feature.title || feature.description
+                            ? html`
+                                <div class="pf-card-content">
+                                  ${feature.title
+                                    ? html`
+                                        <h3 class="pf-card-title">
+                                          ${feature.title}
+                                        </h3>
+                                      `
+                                    : ""}
+
+                                  ${feature.description
+                                    ? html`
+                                        <p class="pf-card-text">
+                                          ${feature.description}
+                                        </p>
+                                      `
+                                    : ""}
+                                </div>
+                              `
+                            : ""}
+                          ${feature.image &&
+                          !this.failedImages.has(feature.image)
+                            ? html`
+                                <span class="pf-thumb">
+                                  ${this.renderImage(
+                                    feature.image,
+                                    feature.title || "صورة الميزة",
+                                    "",
+                                    "lazy"
+                                  )}
+                                </span>
+                              `
+                            : ""}
                         `
-                      : ""}
+                      : html`
+                          ${feature.image &&
+                          !this.failedImages.has(feature.image)
+                            ? html`
+                                <span class="pf-thumb">
+                                  ${this.renderImage(
+                                    feature.image,
+                                    feature.title || "صورة الميزة",
+                                    "",
+                                    "lazy"
+                                  )}
+                                </span>
+                              `
+                            : ""}
+                          ${feature.title || feature.description
+                            ? html`
+                                <div class="pf-card-content">
+                                  ${feature.title
+                                    ? html`
+                                        <h3 class="pf-card-title">
+                                          ${feature.title}
+                                        </h3>
+                                      `
+                                    : ""}
 
-                    <div class="pf-card-content">
+                                  ${feature.description
+                                    ? html`
+                                        <p class="pf-card-text">
+                                          ${feature.description}
+                                        </p>
+                                      `
+                                    : ""}
+                                </div>
+                              `
+                            : ""}
+                        `}
 
-                      ${feature.title?.trim()
-                        ? html`
-                            <h3 class="pf-card-title">
-                              ${feature.title}
-                            </h3>
-                          `
-                        : ""}
-
-                      ${feature.description?.trim()
-                        ? html`
-                            <p class="pf-card-text">
-                              ${feature.description}
-                            </p>
-                          `
-                        : ""}
-
-                    </div>
                   </article>
                 </div>
-              `;
-            })}
+              `
+            )}
 
           </div>
         </div>

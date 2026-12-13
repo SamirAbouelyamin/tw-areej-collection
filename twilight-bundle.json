@@ -350,169 +350,248 @@
                 }
             ]
         },
-   
-{
-  "title": "مميزات العطر",
-  "icon": "sicon-info",
-  "name": "creed-features",
-  "key": "f13b7a91-6c45-4d17-9e28-a3f761c520bd",
-  "path": "home.creed-features",
-  "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
-  "fields": [
-    {
-      "id": "section_title",
-      "type": "string",
-      "label": "عنوان القسم",
-      "value": "مميزات العطر"
-    },
-    {
-      "id": "subtitle",
-      "type": "string",
-      "label": "الوصف أسفل العنوان",
-      "value": ""
-    },
-    {
-      "id": "product_image",
-      "type": "string",
-      "format": "image",
-      "label": "صورة المنتج الرئيسية",
-      "value": "https://iili.io/onOomRR.png"
-    },
-    {
-      "id": "feature_1_image",
-      "type": "string",
-      "format": "image",
-      "label": "صورة الميزة الأولى",
-      "value": ""
-    },
-    {
-      "id": "feature_1_title",
-      "type": "string",
-      "label": "عنوان الميزة الأولى",
-      "value": "تركيبة فاخرة"
-    },
-    {
-      "id": "feature_1_description",
-      "type": "string",
-      "label": "وصف الميزة الأولى",
-      "value": "مكونات مختارة بعناية لتجربة عطرية مميزة."
-    },
-    {
-      "id": "feature_2_image",
-      "type": "string",
-      "format": "image",
-      "label": "صورة الميزة الثانية",
-      "value": ""
-    },
-    {
-      "id": "feature_2_title",
-      "type": "string",
-      "label": "عنوان الميزة الثانية",
-      "value": "ثبات مميز"
-    },
-    {
-      "id": "feature_2_description",
-      "type": "string",
-      "label": "وصف الميزة الثانية",
-      "value": "رائحة تدوم وتترك أثرًا أنيقًا."
-    },
-    {
-      "id": "feature_3_image",
-      "type": "string",
-      "format": "image",
-      "label": "صورة الميزة الثالثة",
-      "value": ""
-    },
-    {
-      "id": "feature_3_title",
-      "type": "string",
-      "label": "عنوان الميزة الثالثة",
-      "value": "نفحات متوازنة"
-    },
-    {
-      "id": "feature_3_description",
-      "type": "string",
-      "label": "وصف الميزة الثالثة",
-      "value": "تناغم بين النفحات يمنح العطر طابعًا خاصًا."
-    },
-    {
-      "id": "feature_4_image",
-      "type": "string",
-      "format": "image",
-      "label": "صورة الميزة الرابعة",
-      "value": ""
-    },
-    {
-      "id": "feature_4_title",
-      "type": "string",
-      "label": "عنوان الميزة الرابعة",
-      "value": "أناقة لكل وقت"
-    },
-    {
-      "id": "feature_4_description",
-      "type": "string",
-      "label": "وصف الميزة الرابعة",
-      "value": "اختيار مناسب لإطلالتك اليومية ومناسباتك."
-    },
-    {
-      "id": "background",
-      "type": "string",
-      "format": "color",
-      "label": "لون خلفية القسم",
-      "value": "#f5f4f2"
-    },
-    {
-      "id": "title_color",
-      "type": "string",
-      "format": "color",
-      "label": "لون عنوان القسم",
-      "value": "#14181f"
-    },
-    {
-      "id": "subtitle_color",
-      "type": "string",
-      "format": "color",
-      "label": "لون الوصف",
-      "value": "#5b6573"
-    },
-    {
-      "id": "card_background",
-      "type": "string",
-      "format": "color",
-      "label": "خلفية بطاقات المميزات",
-      "value": "#ffffff"
-    },
-    {
-      "id": "card_border",
-      "type": "string",
-      "format": "color",
-      "label": "لون حدود البطاقات",
-      "value": "#f1f1f2"
-    },
-    {
-      "id": "card_title_color",
-      "type": "string",
-      "format": "color",
-      "label": "لون عناوين المميزات",
-      "value": "#14181f"
-    },
-    {
-      "id": "card_text_color",
-      "type": "string",
-      "format": "color",
-      "label": "لون وصف المميزات",
-      "value": "#6b7280"
-    },
-    {
-      "id": "accent_color",
-      "type": "string",
-      "format": "color",
-      "label": "لون التفاصيل عند المرور",
-      "value": "#8d4dff"
-    }
-  ]
-}
-,
+        {
+            "title": "مميزات العطر",
+            "icon": "sicon-info",
+            "name": "creed-features",
+            "key": "f13b7a91-6c45-4d17-9e28-a3f761c520bd",
+            "path": "home.creed-features",
+            "image": "https://cdn.salla.network/images/themes/default/placeholder.jpg",
+            "fields": [
+                {
+                    "id": "section_title",
+                    "type": "string",
+                    "label": "عنوان القسم",
+                    "value": "مميزات العطر"
+                },
+                {
+                    "id": "subtitle",
+                    "type": "string",
+                    "label": "الوصف أسفل العنوان",
+                    "value": ""
+                },
+                {
+                    "id": "product_image",
+                    "key": "a1f3c2d4-0000-4a6b-9c01-5e7d8f9a0b10",
+                    "type": "string",
+                    "icon": "sicon-image",
+                    "format": "image",
+                    "label": "صورة المنتج الرئيسية",
+                    "value": null,
+                    "required": true,
+                    "placeholder": null,
+                    "description": "ارفع صورة المنتج الرئيسية من جهازك",
+                    "settings": {
+                        "height": 1200,
+                        "width": 1000
+                    }
+                },
+                {
+                    "id": "product_image_url",
+                    "type": "string",
+                    "label": "رابط صورة المنتج الرئيسية (اختياري، له الأولوية)",
+                    "value": ""
+                },
+                {
+                    "id": "product_image_alt",
+                    "type": "string",
+                    "label": "وصف صورة المنتج",
+                    "value": "صورة عطر كريد أفنتوس"
+                },
+                {
+                    "id": "feature_1_image",
+                    "key": "a1f3c2d4-1111-4a6b-9c01-5e7d8f9a0b11",
+                    "type": "string",
+                    "icon": "sicon-image",
+                    "format": "image",
+                    "label": "صورة الميزة الأولى",
+                    "value": null,
+                    "required": false,
+                    "placeholder": null,
+                    "description": "ارفع صورة الميزة الأولى",
+                    "settings": {
+                        "height": 500,
+                        "width": 500
+                    }
+                },
+                {
+                    "id": "feature_1_image_url",
+                    "type": "string",
+                    "label": "رابط صورة الميزة الأولى (اختياري، له الأولوية)",
+                    "value": ""
+                },
+                {
+                    "id": "feature_1_title",
+                    "type": "string",
+                    "label": "عنوان الميزة الأولى",
+                    "value": "تركيبة فاخرة"
+                },
+                {
+                    "id": "feature_1_description",
+                    "type": "string",
+                    "label": "وصف الميزة الأولى",
+                    "value": "مكونات مختارة بعناية لتجربة عطرية مميزة."
+                },
+                {
+                    "id": "feature_2_image",
+                    "key": "a1f3c2d4-2222-4a6b-9c01-5e7d8f9a0b12",
+                    "type": "string",
+                    "icon": "sicon-image",
+                    "format": "image",
+                    "label": "صورة الميزة الثانية",
+                    "value": null,
+                    "required": false,
+                    "placeholder": null,
+                    "description": "ارفع صورة الميزة الثانية",
+                    "settings": {
+                        "height": 500,
+                        "width": 500
+                    }
+                },
+                {
+                    "id": "feature_2_image_url",
+                    "type": "string",
+                    "label": "رابط صورة الميزة الثانية (اختياري، له الأولوية)",
+                    "value": ""
+                },
+                {
+                    "id": "feature_2_title",
+                    "type": "string",
+                    "label": "عنوان الميزة الثانية",
+                    "value": "ثبات مميز"
+                },
+                {
+                    "id": "feature_2_description",
+                    "type": "string",
+                    "label": "وصف الميزة الثانية",
+                    "value": "رائحة تدوم وتترك أثرًا أنيقًا."
+                },
+                {
+                    "id": "feature_3_image",
+                    "key": "a1f3c2d4-3333-4a6b-9c01-5e7d8f9a0b13",
+                    "type": "string",
+                    "icon": "sicon-image",
+                    "format": "image",
+                    "label": "صورة الميزة الثالثة",
+                    "value": null,
+                    "required": false,
+                    "placeholder": null,
+                    "description": "ارفع صورة الميزة الثالثة",
+                    "settings": {
+                        "height": 500,
+                        "width": 500
+                    }
+                },
+                {
+                    "id": "feature_3_image_url",
+                    "type": "string",
+                    "label": "رابط صورة الميزة الثالثة (اختياري، له الأولوية)",
+                    "value": ""
+                },
+                {
+                    "id": "feature_3_title",
+                    "type": "string",
+                    "label": "عنوان الميزة الثالثة",
+                    "value": "نفحات متوازنة"
+                },
+                {
+                    "id": "feature_3_description",
+                    "type": "string",
+                    "label": "وصف الميزة الثالثة",
+                    "value": "تناغم بين النفحات يمنح العطر طابعًا خاصًا."
+                },
+                {
+                    "id": "feature_4_image",
+                    "key": "a1f3c2d4-4444-4a6b-9c01-5e7d8f9a0b14",
+                    "type": "string",
+                    "icon": "sicon-image",
+                    "format": "image",
+                    "label": "صورة الميزة الرابعة",
+                    "value": null,
+                    "required": false,
+                    "placeholder": null,
+                    "description": "ارفع صورة الميزة الرابعة",
+                    "settings": {
+                        "height": 500,
+                        "width": 500
+                    }
+                },
+                {
+                    "id": "feature_4_image_url",
+                    "type": "string",
+                    "label": "رابط صورة الميزة الرابعة (اختياري، له الأولوية)",
+                    "value": ""
+                },
+                {
+                    "id": "feature_4_title",
+                    "type": "string",
+                    "label": "عنوان الميزة الرابعة",
+                    "value": "أناقة لكل وقت"
+                },
+                {
+                    "id": "feature_4_description",
+                    "type": "string",
+                    "label": "وصف الميزة الرابعة",
+                    "value": "اختيار مناسب لإطلالتك اليومية ومناسباتك."
+                },
+                {
+                    "id": "background",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون خلفية القسم",
+                    "value": "#f5f4f2"
+                },
+                {
+                    "id": "title_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون عنوان القسم",
+                    "value": "#14181f"
+                },
+                {
+                    "id": "subtitle_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون الوصف",
+                    "value": "#5b6573"
+                },
+                {
+                    "id": "card_background",
+                    "type": "string",
+                    "format": "color",
+                    "label": "خلفية بطاقات المميزات",
+                    "value": "#ffffff"
+                },
+                {
+                    "id": "card_border",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون حدود البطاقات",
+                    "value": "#f1f1f2"
+                },
+                {
+                    "id": "card_title_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون عناوين المميزات",
+                    "value": "#14181f"
+                },
+                {
+                    "id": "card_text_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون وصف المميزات",
+                    "value": "#6b7280"
+                },
+                {
+                    "id": "accent_color",
+                    "type": "string",
+                    "format": "color",
+                    "label": "لون التفاصيل عند المرور",
+                    "value": "#8d4dff"
+                }
+            ]
+        },
         {
             "title": "مكونات المنتج",
             "icon": "sicon-list",
