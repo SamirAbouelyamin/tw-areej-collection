@@ -1,14 +1,14 @@
 {
     "name": {
-        "en": "Areej Collection",
-        "ar": "مجموعة اريج"
+        "ar": "مجموعة اريج",
+        "en": "Areej Collection"
     },
     "description": {
-        "en": "",
-        "ar": ""
+        "ar": null,
+        "en": null
     },
     "author_email": "samiraboelayemeen@gmail.com",
-    "support_url": "",
+    "support_url": "https://wandering-cloud-3ff2.samiraboelayemeen.workers.dev/",
     "repository": "https://github.com/SamirAbouelyamin/tw-areej-collection",
     "components": [
         {
